@@ -4,7 +4,7 @@
 - 1 cup water
 - 1 cup milk
 - 2 spoons tea leaves
-- 1 spoon sugar
+- 2 spoons sugar
 
 ## Steps
 1. Boil the water and tea leaves.
