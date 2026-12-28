@@ -1,0 +1,12 @@
+# Passwords and keys
+.env
+
+# Files your computer makes
+.DS_Store
+Thumbs.db
+
+# Things you can download again
+node_modules/
+
+# Private notes
+notes-private.txt
