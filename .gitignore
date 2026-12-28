@@ -10,3 +10,4 @@ node_modules/
 
 # Private notes
 notes-private.txt
+*.pptx
