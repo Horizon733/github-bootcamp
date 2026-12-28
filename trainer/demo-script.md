@@ -10,6 +10,7 @@ Do not create files with `echo` in Windows PowerShell 5.1. It saves them as UTF-
 | `main` | A finished Day 1 project |
 | `add-ginger` | A clean merge or a pull request |
 | `sweeter` | A merge conflict with `main` |
+| `add-theme` | A pull request that changes the look of the website |
 
 The tag `demo-start` marks the starting point, so you can always go back.
 
@@ -87,3 +88,31 @@ Create an empty repository on GitHub for this project, then:
 
 On GitHub, choose **Compare and pull request**.
 If you have pushed, do not use `git reset` on `main` any more. Work in a fresh clone instead.
+
+## Day 2: a website with GitHub Pages
+
+You already have a personal site, and this does not touch it. An account gets one personal site
+(`YOU.github.io`) and one more site for each repository (`YOU.github.io/REPOSITORY`).
+If your personal site uses a custom domain, this one appears under that domain instead.
+
+**Before the session:** do these steps once with this repository, so you have a live site as a backup.
+A new site can take up to 10 minutes to appear.
+
+1. Show your own site first, then the repository behind it.
+2. Open this project on GitHub. On a free account it must be **public**.
+3. Go to **Settings**, then **Pages**.
+4. Under **Source**, choose **Deploy from a branch**.
+5. Choose **main** and **/(root)**, then **Save**.
+6. Refresh the page after a while and press **Visit site**.
+
+There is no HTML here. GitHub turns `README.md` into the home page and the recipe files into pages.
+
+### Change the site with a pull request
+
+The `add-theme` branch adds one line that gives the site a new look.
+
+    git push origin add-theme
+
+Open a pull request, merge it, and refresh the site after a few minutes.
+
+If the site does not change: look at the **Actions** tab for the build, then refresh with Ctrl + F5.

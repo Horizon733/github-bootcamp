@@ -1,0 +1,6 @@
+title: Recipe book
+description: Simple recipes from our team
+
+# Keep the trainer notes off the website
+exclude:
+  - trainer
