@@ -5,6 +5,7 @@ Simple recipes from our team. This is the practice project for the Git and GitHu
 ## Recipes
 - [Masala chai](chai.md)
 - [Lemon rice](lemon-rice.md)
+- [Jalebi](jalebi.md)
 - [Samosa](samosa.md)
 
 ## How to add one
