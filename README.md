@@ -6,6 +6,8 @@ Simple recipes from our team. This is the practice project for the Git and GitHu
 - [Masala chai](chai.md)
 - [Lemon rice](lemon-rice.md)
 - [Maggi](maggi.md)
+- [Jalebi](jalebi.md)
+- [Samosa](samosa.md)
 
 ## How to add one
 1. Create a branch, for example `add-poha`
